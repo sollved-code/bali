@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Villa Gendang · Jason's 50th · 19–27 May 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bone:#fbf4e9;        /* warm cream base */
+    --bone-2:#fffaf2;      /* raised card */
+    --ink:#2a1e14;         /* warm near-black text */
+    --ink-dim:#7a6a58;     /* secondary */
+    --orange:#ff7a1a;
+    --orange-2:#ff9d3c;
+    --pink:#ff2f86;
+    --pink-2:#ff6aa8;
+    --sky:#2eaee0;
+    --jade:#1f8f6a;
+    --line:#e8dcc9;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Manrope',sans-serif;background:var(--bone);color:var(--ink);
+    -webkit-font-smoothing:antialiased;line-height:1.6;overflow-x:hidden}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+  ::selection{background:var(--pink);color:#fff}
+
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity 1s cubic-bezier(.2,.6,.2,1),transform 1s cubic-bezier(.2,.6,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+
+  .shell{max-width:1060px;margin:0 auto;padding:0 clamp(1.4rem,5vw,3.5rem)}
+  .eyebrow{font-family:'Familjen Grotesk',sans-serif;font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;font-weight:600}
+  .display{font-family:'Clash Display','Familjen Grotesk',sans-serif}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:6rem 0 5rem;overflow:hidden}
+  /* villa photo layer — save the pool image beside this file as villa-hero.jpg */
+  .hero .photo{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center;
+    background-image:linear-gradient(120deg,rgba(20,12,8,.78) 0%,rgba(20,12,8,.30) 45%,rgba(20,12,8,.12) 70%,transparent 100%),
+      linear-gradient(0deg,rgba(20,12,8,.72),transparent 55%),
+      url('villa-hero.jpg');}
+  /* warm accent wash sits over the photo */
+  .hero::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+    background:
+      radial-gradient(60% 45% at 85% 12%,rgba(255,157,60,.22),transparent 60%),
+      radial-gradient(45% 40% at 10% 95%,rgba(255,47,134,.14),transparent 62%);
+    mix-blend-mode:screen;}
+  .hero .shell{position:relative;z-index:1}
+  .hero h1{color:var(--bone)}
+  .hero .sub{color:#f0e6d6;opacity:.92}
+  .kicker{display:flex;align-items:center;gap:.9rem;margin-bottom:2.2rem}
+  .kicker .rule{height:2px;width:44px;background:linear-gradient(90deg,var(--orange),var(--pink));border-radius:2px}
+  .kicker .eyebrow{color:var(--pink)}
+  .hero h1{font-weight:600;line-height:.94;font-size:clamp(3rem,11vw,8rem);letter-spacing:-.02em}
+  .hero h1 .sun{background:linear-gradient(105deg,var(--orange-2),var(--orange) 40%,var(--pink) 90%);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero .sub{margin-top:1.7rem;font-size:clamp(1.05rem,2.2vw,1.35rem);color:var(--ink-dim);max-width:36ch;font-weight:400}
+  .meta-row{margin-top:2.8rem;display:flex;flex-wrap:wrap;gap:2.2rem}
+  .meta{border-left:2px solid;border-image:linear-gradient(var(--orange),var(--pink)) 1;padding-left:1rem}
+  .meta .k{font-family:'Familjen Grotesk';font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--pink);display:block;margin-bottom:.3rem;font-weight:600}
+  .meta .v{font-family:'Clash Display';font-weight:500;font-size:1.2rem;color:var(--bone)}
+  .scrollcue{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);z-index:1;
+    font-family:'Familjen Grotesk';font-size:.64rem;letter-spacing:.28em;text-transform:uppercase;color:#e8dcc9;opacity:.85;
+    display:flex;flex-direction:column;align-items:center;gap:.55rem}
+  .scrollcue .l{width:2px;height:34px;background:linear-gradient(var(--orange),transparent);border-radius:2px;animation:drop 2.2s ease-in-out infinite}
+  @keyframes drop{0%,100%{transform:scaleY(.4);transform-origin:top;opacity:.5}50%{transform:scaleY(1);opacity:1}}
+
+  /* ---------- INTRO ---------- */
+  .intro{padding:6.5rem 0;border-top:1px solid var(--line)}
+  .intro-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(2rem,6vw,4.5rem);align-items:start}
+  .intro h2{font-family:'Clash Display';font-weight:500;font-size:clamp(1.9rem,4.5vw,3rem);line-height:1.1;letter-spacing:-.01em}
+  .intro h2 em{font-style:normal;background:linear-gradient(100deg,var(--orange),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .intro p{color:var(--ink-dim);font-size:1.1rem;margin-bottom:1rem;font-weight:400}
+  .intro p strong{color:var(--ink);font-weight:600}
+  @media(max-width:720px){.intro-grid{grid-template-columns:1fr;gap:1.4rem}}
+
+  /* ---------- TIMELINE ---------- */
+  .days{padding:5.5rem 0;border-top:1px solid var(--line)}
+  .days-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:3rem;flex-wrap:wrap;gap:1rem}
+  .days-head h2{font-family:'Clash Display';font-weight:500;font-size:clamp(1.9rem,4.5vw,2.8rem)}
+  .days-head .eyebrow{color:var(--pink)}
+  .tl{position:relative}
+  .tl::before{content:"";position:absolute;left:calc(2.6rem - 1px);top:.6rem;bottom:.6rem;width:2px;background:var(--line);border-radius:2px}
+  .row{position:relative;display:grid;grid-template-columns:5.2rem 1fr;gap:clamp(1rem,4vw,2.4rem);
+    padding:1.5rem 0;border-bottom:1px solid var(--line);cursor:pointer;transition:background .3s ease}
+  .row:hover{background:#fff8ee}
+  .row:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+  .num{position:relative;z-index:1;font-family:'Clash Display';font-weight:600;font-size:1.5rem;text-align:center;
+    background:linear-gradient(160deg,var(--orange),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .num::after{content:"";position:absolute;top:2.5rem;left:50%;transform:translate(-50%,0);
+    width:11px;height:11px;border-radius:50%;background:var(--bone);border:2px solid var(--orange);box-shadow:0 0 0 3px var(--bone)}
+  .row.on .num::after{background:linear-gradient(var(--orange),var(--pink));border-color:transparent}
+  .body{min-width:0}
+  .body .date{font-family:'Familjen Grotesk';font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-dim);margin-bottom:.28rem;font-weight:600}
+  .body h3{font-family:'Clash Display';font-weight:500;font-size:1.55rem;letter-spacing:-.01em}
+  .detail{max-height:0;overflow:hidden;transition:max-height .5s cubic-bezier(.2,.6,.2,1),opacity .5s ease,margin .5s ease;opacity:0}
+  .row.on .detail{max-height:360px;opacity:1;margin-top:1rem}
+  .detail div{display:flex;gap:1.3rem;padding:.42rem 0;font-size:1rem;font-weight:400}
+  .detail .t{flex:none;width:6rem;color:var(--pink);font-weight:600;font-size:.86rem;padding-top:.1rem}
+  .detail .a{color:var(--ink-dim)}
+  .detail .a.edit{color:var(--orange);font-weight:500}
+  .plus{position:absolute;right:.2rem;top:1.8rem;color:var(--orange);font-family:'Clash Display';font-weight:400;font-size:1.5rem;transition:transform .4s ease}
+  .row.on .plus{transform:rotate(45deg)}
+
+  /* ---------- KNOW ---------- */
+  .know{padding:5.5rem 0;border-top:1px solid var(--line)}
+  .know h2{font-family:'Clash Display';font-weight:500;font-size:clamp(1.9rem,4.5vw,2.8rem);margin-bottom:2.6rem}
+  .villa-shot{width:100%;aspect-ratio:16/9;border-radius:16px;margin-bottom:1.6rem;background-size:cover;background-position:center;
+    background-image:url('villa-hero.jpg');box-shadow:0 20px 50px rgba(42,30,20,.14)}
+  .villa-cap{font-family:'Familjen Grotesk';font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-dim);margin:-.9rem 0 2.4rem;font-weight:600}
+  .kgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .kcard{background:var(--bone-2);padding:1.9rem 1.7rem}
+  .kcard .kk{font-family:'Familjen Grotesk';font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--pink);margin-bottom:.8rem;font-weight:600}
+  .kcard h4{font-family:'Clash Display';font-weight:500;font-size:1.25rem;margin-bottom:.45rem}
+  .kcard p{color:var(--ink-dim);font-size:.96rem;font-weight:400}
+  .kcard p .edit{color:var(--orange);font-weight:500}
+
+  /* ---------- CLOSE ---------- */
+  .close{padding:6rem 0 7rem;border-top:1px solid var(--line);text-align:center;position:relative;overflow:hidden}
+  .close::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 60% at 50% 20%,rgba(255,157,60,.14),transparent 65%)}
+  .close .shell{position:relative}
+  .close .eyebrow{color:var(--pink);margin-bottom:1.4rem}
+  .close h2{font-family:'Clash Display';font-weight:600;font-size:clamp(2.2rem,6.5vw,4.2rem);line-height:1.02;letter-spacing:-.02em}
+  .close h2 .sun{background:linear-gradient(105deg,var(--orange-2),var(--orange) 45%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .crew{margin-top:2.4rem;display:flex;justify-content:center;gap:.85rem;flex-wrap:wrap;font-family:'Clash Display';font-weight:500;font-size:1.2rem}
+  .crew span{color:var(--ink)}
+  .crew .dot{background:linear-gradient(var(--orange),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+  footer{border-top:1px solid var(--line);padding:2.2rem 0;text-align:center;color:var(--ink-dim);font-family:'Familjen Grotesk';font-size:.8rem;letter-spacing:.05em}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="photo"></div>
+  <div class="shell">
+    <div class="kicker reveal">
+      <span class="rule"></span>
+      <span class="eyebrow">Villa Gendang · Seminyak, Bali</span>
+    </div>
+    <h1 class="reveal">Jason's <span class="sun">50th</span><br>in Bali.</h1>
+    <p class="sub reveal">Three couples, one villa, nine days of sun to mark the big five-oh.</p>
+    <div class="meta-row reveal">
+      <div class="meta"><span class="k">Dates</span><span class="v">19–27 May 2027</span></div>
+      <div class="meta"><span class="k">Where</span><span class="v">Kuta Utara, Bali</span></div>
+      <div class="meta"><span class="k">Occasion</span><span class="v">The big 50</span></div>
+    </div>
+  </div>
+  <div class="scrollcue"><span>The plan</span><span class="l"></span></div>
+</header>
+
+<section class="intro">
+  <div class="shell intro-grid">
+    <h2 class="reveal">Not a party.<br>A whole <em>week</em>.</h2>
+    <div class="reveal">
+      <p>Six of us — <strong>Jason &amp; Kylie</strong>, <strong>Marek &amp; De</strong>, <strong>Mick &amp; Paige</strong> — taking over a villa with a pool, with nowhere to be except the birthday table on the 23rd.</p>
+      <p>Long mornings by the water, a day for the girls, a day for the boys, an island crossing, and one big dinner. Everything below is a rhythm, not a timetable — turn up to what you fancy.</p>
+    </div>
+  </div>
+</section>
+
+<section class="days">
+  <div class="shell">
+    <div class="days-head reveal">
+      <h2>Nine days</h2>
+      <span class="eyebrow">Tap a day</span>
+    </div>
+    <div class="tl" id="tl"></div>
+  </div>
+</section>
+
+<section class="know">
+  <div class="shell">
+    <h2 class="reveal">Need to know</h2>
+    <div class="villa-shot reveal"></div>
+    <p class="villa-cap reveal">Villa Gendang · the pool pavilion</p>
+    <div class="kgrid reveal">
+      <div class="kcard"><div class="kk">The Villa</div><h4>Villa Gendang</h4><p>Three bedrooms, three baths, private pool, beach access. Sleeps six — exactly us. Self check-in from 3pm via villa staff.</p></div>
+      <div class="kcard"><div class="kk">Location</div><h4>Kuta Utara</h4><p>On the Seminyak–Canggu edge. Cafés, bars and beaches close by; ~30–45 min from the airport.</p></div>
+      <div class="kcard"><div class="kk">Getting There</div><h4>Fly to Denpasar</h4><p class="edit">[EDIT: Melbourne direct ~6hrs. Aim to land 19 May. Confirm transfer.]</p></div>
+      <div class="kcard"><div class="kk">The Money</div><h4>What's covered</h4><p class="edit">[EDIT: villa split per couple, dinner kitty, what's self-funded.]</p></div>
+      <div class="kcard"><div class="kk">Bring</div><h4>The essentials</h4><p>Swimmers, one good outfit for the birthday night, sunscreen, a hat, cash for the markets.</p></div>
+      <div class="kcard"><div class="kk">Logistics</div><h4>Group chat</h4><p class="edit">[EDIT: WhatsApp link — everything lives there.]</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="shell">
+    <div class="eyebrow reveal">The Crew</div>
+    <h2 class="reveal">Six of us. One <span class="sun">fiftieth</span>. Bali.</h2>
+    <div class="crew reveal">
+      <span>Jason &amp; Kylie</span><span class="dot">·</span>
+      <span>Marek &amp; De</span><span class="dot">·</span>
+      <span>Mick &amp; Paige</span>
+    </div>
+  </div>
+</section>
+
+<footer>Villa Gendang · 19–27 May 2027 · See you poolside.</footer>
+
+<script>
+  const days = [
+    {n:"1", dow:"Tue 19 May",   t:"Arrival", items:[
+      ["Afternoon","Land at Denpasar, transfer to Villa Gendang"],
+      ["3:00 pm","Check in — self check-in via villa staff"],
+      ["Evening","Welcome drinks by the pool, easy first dinner in"],
+    ]},
+    {n:"2", dow:"Wed 20 May",   t:"Settling in", items:[
+      ["Morning","Slow breakfast, the pool"],
+      ["Midday","Beach club — [EDIT: Potato Head / Finns / your pick]"],
+      ["Evening","Sunset drinks, dinner out"],
+    ]},
+    {n:"3", dow:"Thu 21 May",   t:"Girls' day", items:[
+      ["Day","Kylie, De & Paige — [EDIT: spa, shopping, long lunch]"],
+      ["Meanwhile","The boys do their own thing"],
+      ["Evening","Back together for dinner"],
+    ]},
+    {n:"4", dow:"Fri 22 May",   t:"Boys' day", items:[
+      ["Day","Jason, Marek & Mick — [EDIT: golf, surf, or a slow crawl]"],
+      ["Meanwhile","The girls do their own thing"],
+      ["Evening","Back together for dinner"],
+    ]},
+    {n:"5", dow:"Sat 23 May",   t:"Island day + the big dinner", items:[
+      ["Morning","Boat across — [EDIT: Nusa Penida / Lembongan]"],
+      ["Day","Snorkelling, hidden beaches, island lunch"],
+      ["7:00 pm","The birthday dinner — private, catered, at the villa"],
+    ]},
+    {n:"6", dow:"Sun 24 May",   t:"Nothing at all", items:[
+      ["All day","No plans. Pool, food, shade"],
+      ["Evening","Quiet dinner in"],
+    ]},
+    {n:"7", dow:"Mon 25 May",   t:"Open", items:[
+      ["Day","[EDIT: Ubud, a surf lesson, the spa — or more nothing]"],
+      ["Evening","Dinner out as a group"],
+    ]},
+    {n:"8", dow:"Tue 26 May",   t:"Last full day", items:[
+      ["Day","Markets, massages, final swims"],
+      ["Evening","The last long dinner"],
+    ]},
+    {n:"9", dow:"Wed 27 May",   t:"Departure", items:[
+      ["Morning","Breakfast, packing"],
+      ["11:00 am","Checkout"],
+      ["—","Transfers onward"],
+    ]},
+  ];
+
+  const tl = document.getElementById('tl');
+  days.forEach((d,i)=>{
+    const row = document.createElement('div');
+    row.className = 'row' + (i===0?' on':'');
+    row.tabIndex = 0; row.setAttribute('role','button'); row.setAttribute('aria-expanded', i===0);
+    row.innerHTML = `
+      <div class="num">${d.n}</div>
+      <div class="body">
+        <div class="date">${d.dow}</div>
+        <h3>${d.t}</h3>
+        <div class="detail">
+          ${d.items.map(([t,a])=>`<div><span class="t">${t}</span><span class="a${/\[EDIT/.test(a)?' edit':''}">${a}</span></div>`).join('')}
+        </div>
+      </div>
+      <div class="plus">+</div>`;
+    const toggle=()=>{const on=row.classList.toggle('on');row.setAttribute('aria-expanded',on)};
+    row.addEventListener('click',toggle);
+    row.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}});
+    tl.appendChild(row);
+  });
+
+  const io = new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
