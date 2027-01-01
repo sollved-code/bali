@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Jason's 50th · Seminyak, Bali · 19–27 May 2027</title>
+<title>Jason's 50th · Bali · 19–27 May 2027</title>
 <meta name="description" content="Six of us. One private villa in Seminyak. Nine days. 19–27 May 2027.">
 <meta name="theme-color" content="#f6f1e7">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,8 +39,12 @@ section{padding:clamp(4.5rem,10vw,8rem) 0}
 /* NAV */
 nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,box-shadow .35s;color:var(--ink)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.mark{font-family:var(--disp);font-size:1.3rem;letter-spacing:0;text-decoration:none;color:inherit;font-weight:500}
-.mark span{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;opacity:.75;margin-left:.6rem;font-weight:400}
+.mark{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:inherit;text-transform:none;letter-spacing:0;opacity:1;font-size:1rem}
+.mark .fl{width:34px;height:34px;color:var(--orange);flex:none;transition:transform 1.2s cubic-bezier(.2,.65,.2,1)}
+.mark:hover .fl{transform:rotate(72deg)}
+.mark .wm{display:flex;flex-direction:column;line-height:1}
+.mark .wm b{font-family:var(--disp);font-style:italic;font-weight:500;font-size:1.45rem;letter-spacing:.01em}
+.mark .wm i{font-style:normal;font-family:var(--mono);font-size:.58rem;letter-spacing:.32em;text-transform:uppercase;color:var(--dim);margin-top:.3rem;font-weight:500}
 nav ul{display:flex;gap:1.8rem;list-style:none}
 nav a{color:inherit;text-decoration:none;font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500;opacity:.8}
 nav a:hover{opacity:1}
@@ -206,29 +210,44 @@ footer h2{font-size:clamp(2.6rem,7vw,5.4rem);font-weight:400;color:#fff}
 footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:3.5rem;padding-top:1.4rem;border-top:1px solid #3a2f25}
 footer .lab{color:#9d8f80}
 footer .sun{color:var(--gold-lt)}
+/* KEY DATES */
+.kd{margin-top:3rem;border-top:1px solid var(--line)}
+.kd .r{display:grid;grid-template-columns:9rem minmax(0,1fr) auto;gap:1.5rem;align-items:baseline;padding:1.3rem 0;border-bottom:1px solid var(--line)}
+.kd .d{font-family:var(--mono);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;color:var(--dim)}
+.kd b{font-family:var(--disp);font-weight:500;font-size:1.6rem}
+.kd .t{color:var(--body);font-style:italic}
+.kd .r.star b,.kd .r.star .d{color:var(--orange)}
+.kd .r.star b{font-style:italic}
+@media(max-width:600px){.kd .r{grid-template-columns:1fr;gap:.2rem}}
+/* MORE TO COME */
+.more{text-align:center;background:var(--jade);color:#f6f1e7;position:relative}
+.more::before{content:"";position:absolute;inset:1.2rem;border:1px solid rgba(217,191,134,.35);pointer-events:none}
+.more .lab{color:var(--gold-lt)}
+.more h2{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:400;margin-top:1rem}
+.more h2 em{color:var(--gold-lt)}
+.more .wrap{padding-left:clamp(2.4rem,6vw,3rem);padding-right:clamp(2.4rem,6vw,3rem)}
+.more p{max-width:46ch;margin:1.4rem auto 0;color:rgba(246,241,231,.88);font-size:1.15rem}
 </style>
 </head>
 <body>
 
 <nav id="nav">
   <div class="wrap">
-    <a class="mark" href="#top">Jason · 50<span>Bali 2027</span></a>
+    <a class="mark" href="#top" aria-label="The Fiftieth, Bali 2027"><svg class="fl" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.1"><ellipse cx="20" cy="11" rx="5.2" ry="9" transform="rotate(0 20 20)"/><ellipse cx="20" cy="11" rx="5.2" ry="9" transform="rotate(72 20 20)"/><ellipse cx="20" cy="11" rx="5.2" ry="9" transform="rotate(144 20 20)"/><ellipse cx="20" cy="11" rx="5.2" ry="9" transform="rotate(216 20 20)"/><ellipse cx="20" cy="11" rx="5.2" ry="9" transform="rotate(288 20 20)"/></g><circle cx="20" cy="20" r="2.6" fill="currentColor"/></svg><span class="wm"><b>The Fiftieth</b><i>Bali &middot; MMXXVII</i></span></a>
     <ul>
-      <li><a href="#villa">The Villa</a></li>
-      <li><a href="#included">Included</a></li>
-      <li><a href="#plan">Itinerary</a></li>
-      <li><a href="#details">Details</a></li>
+      <li><a href="#arrivals">Arrivals</a></li>
+      <li><a href="#dates">Key dates</a></li>
     </ul>
   </div>
 </nav>
 
 <header class="hero" id="top">
     <div class="wrap">
-    <div class="lab rv orn">A secret villa &nbsp;·&nbsp; Seminyak, Bali</div>
+    <div class="lab rv orn">Seminyak &nbsp;·&nbsp; Bali</div>
     <h1 class="rv">Jason turns<br><em class="sun">fifty</em></h1>
     <div class="hbot rv">
       <div class="when"><span>Wednesday 19 May 2027</span><i>to</i><span>Thursday 27 May 2027</span></div>
-      <p>Three couples, a private villa we're keeping secret, and nine days in Seminyak.</p>
+      <p>Three couples and nine days in Seminyak. Save the dates — more to come.</p>
       <div class="cd" aria-label="Countdown to arrival">
         <div><b id="cd-d">–</b><span>Days</span></div>
         <div><b id="cd-h">–</b><span>Hours</span></div>
@@ -238,16 +257,6 @@ footer .sun{color:var(--gold-lt)}
   </div>
 </header>
 
-<div class="strip">
-  <div class="wrap">
-    <div><span class="lab">Dates</span><b>19–27 May 2027</b></div>
-    <div><span class="lab">Where</span><b>Seminyak, Bali</b></div>
-    <div><span class="lab">Rooms</span><b>One each, en suite</b></div>
-    <div><span class="lab">Service</span><b>Fully staffed</b></div>
-    <div><span class="lab">The villa</span><b><em class="sun">Under wraps</em></b></div>
-  </div>
-</div>
-
 <section class="invite">
   <div class="wrap g">
     <div class="rv">
@@ -255,8 +264,8 @@ footer .sun{color:var(--gold-lt)}
       <h2 class="h2" style="margin-top:1.2rem">Not a night.<br>A whole week.</h2>
     </div>
     <div class="rv">
-      <p>I'm turning fifty, and rather than one party that ends at midnight, we're taking a private villa in the middle of Seminyak for nine days. Which villa is a surprise.</p>
-      <p>Breakfast cooked for us every morning, a butler looking after the details, Seminyak's best restaurants on the doorstep — and on <strong>Sunday 23 May</strong>, a full day given over to the birthday.</p>
+      <p>I'm turning fifty, and rather than one party that ends at midnight, we're spending nine days together in Seminyak.</p>
+      <p>Long lunches, the Hawks, a beach club, plenty of pool time — and on <strong>Sunday 23 May</strong>, a full day given over to the birthday.</p>
       <div class="crew">
         <div><span class="lab">Hosts</span><b>Jason &amp; Kylie</b></div>
         <div><span class="lab">With</span><b>Marek &amp; De</b></div>
@@ -270,114 +279,34 @@ footer .sun{color:var(--gold-lt)}
   <div class="wrap">
     <div class="lab rv"><b>02</b> &nbsp;Comings &amp; goings</div>
     <h2 class="h2 rv" style="margin-top:1.2rem">Who lands when</h2>
-    <p class="lede rv" style="margin-top:1.2rem">The villa sends a driver for every flight, so nobody needs the address — just look for your name on the sign. Two pickups on the 19th, three drop-offs at the end.</p>
     <div class="cg rv">
       <div class="r hd"><span class="lab">Couple</span><span class="lab">Arrive</span><span class="lab">Depart</span><span class="lab">Nights</span></div>
-      <div class="r"><b>Jason &amp; Kylie</b><span class="v"><small>Arrive</small>Wed 19 May<em class="tm">2:45 pm</em></span><span class="v"><small>Depart</small>Sun 30 May</span><span class="n">Eleven nights — staying on after the group</span></div>
+      <div class="r"><b>Jason &amp; Kylie</b><span class="v"><small>Arrive</small>Wed 19 May<em class="tm">2:45 pm</em></span><span class="v"><small>Depart</small>Sun 30 May</span><span class="n">Eleven nights</span></div>
       <div class="r"><b>Marek &amp; De</b><span class="v"><small>Arrive</small>Wed 19 May<em class="tm">2:45 pm</em></span><span class="v"><small>Depart</small>Thu 27 May</span><span class="n">Eight nights</span></div>
-      <div class="r"><b>Mick &amp; Paige</b><span class="v"><small>Arrive</small>Wed 19 May<em class="tm">10:00 pm</em></span><span class="v"><small>Depart</small>Wed 26 May</span><span class="n">Seven nights — late arrival, nightcap waiting</span></div>
+      <div class="r"><b>Mick &amp; Paige</b><span class="v"><small>Arrive</small>Wed 19 May<em class="tm">10:00 pm</em></span><span class="v"><small>Depart</small>Wed 26 May</span><span class="n">Seven nights</span></div>
     </div>
   </div>
 </section>
 
-<section class="villa" id="villa">
-  <div class="wrap secret">
-    <div class="rv">
-      <div class="lab"><b>03</b> &nbsp;The villa</div>
-      <h2 class="h2" style="margin-top:1.2rem">It's a <em class="sun">secret.</em></h2>
-      <p class="lede" style="margin-top:1.2rem">No name, no photos, no address. You'll see it when the car pulls up on the 19th. Here's all we'll say for now.</p>
-      <ul class="spaces">
-        <li><span class="n">01</span><div><h4>A private pool</h4><p>Ours alone, for the whole week.</p></div></li>
-        <li><span class="n">02</span><div><h4>A room for every couple</h4><p>Each with its own en suite. Rooms allocated on arrival.</p></div></li>
-        <li><span class="n">03</span><div><h4>Fully staffed</h4><p>A butler, a chef and housekeeping looking after us.</p></div></li>
-        <li><span class="n">04</span><div><h4>Right in Seminyak</h4><p>The best restaurants and shops on the doorstep.</p></div></li>
-      </ul>
-    </div>
-    <div class="seal rv" aria-label="Sealed until arrival">
-      <div class="seal-in">
-        <span class="lab">Revealed</span>
-        <div class="wax">50</div>
-        <b>Wednesday 19 May</b>
-        <span class="when2">on arrival</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="included">
+<section class="rule" id="dates">
   <div class="wrap">
-    <div class="lab rv"><b>04</b> &nbsp;Looked after</div>
-    <h2 class="h2 rv" style="margin-top:1.2rem">What's included</h2>
-    <p class="lede rv" style="margin-top:1.2rem">The villa is fully staffed. Nobody spends the week cooking, cleaning or chasing drivers.</p>
-    <div class="inc rv">
-      <div><span class="lab">Arrival &amp; departure</span><h4>Airport transfers</h4><p>Arranged by the villa for every flight in and out. <span class="edit">[EDIT: confirm complimentary]</span></p></div>
-      <div><span class="lab">Every morning</span><h4>Breakfast cooked for us</h4><p>Made fresh each day — we just cover the groceries.</p></div>
-      <div><span class="lab">All week</span><h4>Butler service</h4><p>Bookings, drivers, the beach club — handled.</p></div>
-      <div><span class="lab">All week</span><h4>Villa manager</h4><p>On hand for anything the house needs.</p></div>
-      <div><span class="lab">Every day</span><h4>Housekeeping</h4><p>Rooms made up daily.</p></div>
-      <div><span class="lab">On demand</span><h4>Personal chef</h4><p>Lunch or dinner in, curated whenever we want it. <span class="edit">[EDIT: confirm chef fee]</span></p></div>
-    </div>
-    <p class="fine rv"><i></i><span>Groceries for breakfast and dinners in, and drinks for the villa, come out of the <a href="#kitty" style="color:var(--orange)">house kitty</a>.</span></p>
-  </div>
-</section>
-
-<section class="rule" id="plan">
-  <div class="wrap">
-    <div class="lab rv"><b>05</b> &nbsp;Day by day</div>
-    <h2 class="h2 rv" style="margin-top:1.2rem">Nine days</h2>
-    <p class="lede rv" style="margin-top:1.2rem">A rhythm, not a timetable. The fixed points are the Hawks on the 21st and the birthday on the 23rd.</p>
-    <div class="days rv" id="days" role="tablist" aria-label="Choose a day"></div>
-    <div class="panel rv" id="panel" role="tabpanel" aria-live="polite"></div>
-  </div>
-</section>
-
-<section class="bday">
-  <div class="wrap">
-    <div class="rv">
-      <div class="lab">Sunday 23 May 2027</div>
-      <h2>The <b>fiftieth.</b></h2>
-    </div>
-    <div class="rv">
-      <p>A day given over to the birthday, ending with the chef cooking for the six of us at the villa.</p>
-      <ol>
-        <li><span>Morning</span>Birthday breakfast by the pool</li>
-        <li><span>Day</span><span class="edit" style="color:#fff;opacity:.9;width:auto;font-family:inherit;text-transform:none;letter-spacing:0;font-size:1rem">Planned activity — to be confirmed</span></li>
-        <li><span>Sunset</span>Cocktails from the butler's bar</li>
-        <li><span>Evening</span>Chef's in-villa birthday dinner</li>
-        <li><span>Dress</span><span class="edit" style="color:#fff;opacity:.9;width:auto;font-family:inherit;text-transform:none;letter-spacing:0;font-size:1rem">[EDIT: dress code / theme]</span></li>
-      </ol>
+    <div class="lab rv"><b>03</b> &nbsp;Save the dates</div>
+    <h2 class="h2 rv" style="margin-top:1.2rem">The fixed points</h2>
+    <div class="kd rv">
+      <div class="r"><span class="d">Wed 19 May</span><b>Touchdown</b><span class="t">Arrivals, Denpasar</span></div>
+      <div class="r"><span class="d">Fri 21 May</span><b>Hawks at the bar</b><span class="t">5 pm bounce, Bali time</span></div>
+      <div class="r star"><span class="d">Sun 23 May</span><b>The fiftieth</b><span class="t">The birthday</span></div>
+      <div class="r"><span class="d">Tue 25 May</span><b>Beach club</b><span class="t">Canggu</span></div>
+      <div class="r"><span class="d">Thu 27 May</span><b>Farewell</b><span class="t">Departures</span></div>
     </div>
   </div>
 </section>
 
-<section id="details">
+<section class="more">
   <div class="wrap">
-    <div class="lab rv"><b>06</b> &nbsp;Need to know</div>
-    <h2 class="h2 rv" style="margin-top:1.2rem">The details</h2>
-    <div class="kitty rv" id="kitty">
-      <div>
-        <span class="lab">The house kitty</span>
-        <div class="amt">$500 <small>AUD per couple to start</small></div>
-        <div class="idr">≈ Rp 6,250,000 per couple</div>
-        <p class="rules">$1,500 (≈ Rp 18,750,000) in the pot to begin. Kylie runs it. Rupiah figures are approximate, at about Rp 12,500 to the dollar. Covers what we share at the villa; meals and drinks out are your own.</p>
-      </div>
-      <div>
-        <ul>
-          <li>Groceries for daily breakfast and the chef's meals in, including the birthday dinner</li>
-          <li>Drinks for the villa — wine, spirits, beer, mixers</li>
-          <li>Water, snacks, and a thank-you tip for the villa staff</li>
-        </ul>
-        <p class="rules">When it runs low, everyone tops up evenly; anything left at the end is split back. Pay in to Kylie's Wise account. <span class="edit">[EDIT: Wise details]</span></p>
-      </div>
-    </div>
-    <div class="prac rv">
-      <div><span class="lab">Flights</span><h4>Into Denpasar</h4><p>Landings at 2:45 pm and 10:00 pm on the 19th. <span class="edit">[EDIT: flight numbers for the butler]</span></p></div>
-      <div><span class="lab">Time zone</span><h4>Two hours behind</h4><p>Bali is two hours behind Melbourne in May — the Hawks bounce at 5 pm Bali time on the 21st.</p></div>
-      <div><span class="lab">Passports</span><h4>Entry</h4><p>Six months' validity from arrival. Budget for Bali's visa on arrival and tourist levy.</p></div>
-      <div><span class="lab">Pack</span><h4>Keep it light</h4><p>Laundry is done daily. Swimwear, sunscreen, a hat and one good outfit for the 23rd.</p></div>
-      <div><span class="lab">Arrival card</span><h4>The one clue</h4><p>Indonesia's arrival form asks where you're staying. Jason will send the address privately before you fly — no peeking.</p></div>
-      <div><span class="lab">Group chat</span><h4>Everything lives there</h4><p class="edit">[EDIT: WhatsApp link]</p></div>
-    </div>
+    <div class="lab rv">Watch this space</div>
+    <h2 class="rv">More to <em>come.</em></h2>
+    <p class="rv">The full plan, the house kitty and everything else will land here closer to the date. For now: book your flights, check your passports, and keep the week free.</p>
   </div>
 </section>
 
@@ -386,56 +315,17 @@ footer .sun{color:var(--gold-lt)}
     <div class="lab">See you there</div>
     <h2 style="margin-top:1rem">Six of us.<br>One <span class="sun">fiftieth.</span></h2>
     <div class="bot">
-      <span class="lab">A secret villa · Seminyak</span>
+      <span class="lab">Seminyak · Bali</span>
       <span class="lab">19–27 May 2027</span>
     </div>
   </div>
 </footer>
 
 <script>
-const D=[
- {d:19,w:"Wed",t:"Arrival",s:"Two pickups from Denpasar: the afternoon crew, then Mick and Paige late.",i:[["2:45 pm","Jason, Kylie, Marek & De land — transfer to the villa"],["Afternoon","Welcome drinks, unpack, first swim"],["Evening","First dinner in, cooked by the chef"],["10:00 pm","Mick & Paige land — late transfer, nightcap waiting"]]},
- {d:20,w:"Thu",t:"Stay local",s:"All six together, and nothing further than walking distance.",i:[["Morning","Breakfast by the pool"],["Day","Seminyak on foot — cafés, boutiques, the beach"],["Evening","Sunset drinks, dinner out locally"]]},
- {d:21,w:"Fri",t:"Boys' day & girls' day",s:"Split up by day, and the Hawks are playing that night.",i:[["Day","Boys — [EDIT: plan]"],["Day","Girls — [EDIT: plan]"],["5:00 pm","Hawks bounce at a sports bar — [EDIT: venue]"],["After","Straight into dinner together"]]},
- {d:22,w:"Sat",t:"Free day",s:"Do as much or as little as you like.",i:[["All day","Pool, spa, shopping — or nothing"],["Evening","Optional dinner together"]]},
- {d:23,w:"Sun",t:"The fiftieth",s:"The birthday, ending with the chef's dinner at the villa.",star:1,i:[["Morning","Birthday breakfast by the pool"],["Day","Planned activity — [EDIT: to be confirmed]"],["Evening","Chef's in-villa birthday dinner"]]},
- {d:24,w:"Mon",t:"Free day",s:"The day after. No plans.",i:[["All day","Pool, shade, the cool of the living room"],["Evening","Easy dinner in or out"]]},
- {d:25,w:"Tue",t:"Beach club day",s:"Daybeds, a long lunch, and the sunset.",i:[["Midday","Beach club — [EDIT: Potato Head / Ku De Ta / Mrs Sippy]"],["Sunset","Stay for it"],["Evening","Dinner nearby"]]},
- {d:26,w:"Wed",t:"Villa pool day",s:"A last full day at home — and Mick and Paige head off.",i:[["All day","The pool and sun lounges, maybe a massage"],["Out","Mick & Paige — transfer to the airport [EDIT: time]"],["Evening","Dinner in"]]},
- {d:27,w:"Thu",t:"Departure day",s:"Marek and De head home; Jason and Kylie stay on to the 30th.",i:[["Morning","Last breakfast together"],["Out","Marek & De — transfer to the airport [EDIT: time]"],["Then","Jason & Kylie stay on until Sun 30 May"]]},
-];
-const fmt=s=>s.replace(/\[EDIT[^\]]*\]/g,m=>`<span class="edit">${m}</span>`);
-const days=document.getElementById('days'),panel=document.getElementById('panel');
-let cur=0;
-function show(n,focus){
-  cur=(n+D.length)%D.length;const x=D[cur];
-  [...days.children].forEach((b,j)=>{b.setAttribute('aria-selected',j===cur);b.tabIndex=j===cur?0:-1});
-  const b=days.children[cur];days.scrollTo({left:b.offsetLeft-days.clientWidth/2+b.clientWidth/2,behavior:'smooth'});if(focus)b.focus({preventScroll:true});
-  panel.classList.remove('fade');void panel.offsetWidth;panel.classList.add('fade');
-  panel.innerHTML=`<div><span class="lab">Day ${cur+1} of 9 &nbsp;/&nbsp; ${x.w} ${x.d} May</span>
-    <h3>${x.star?`<span class="sun">${x.t}</span>`:x.t}</h3><p class="sum">${x.s}</p>
-    <div class="navd"><button aria-label="Previous day" onclick="show(cur-1)">←</button><button aria-label="Next day" onclick="show(cur+1)">→</button></div></div>
-    <ol>${x.i.map(([t,a])=>`<li><span class="t">${t}</span><span class="a">${fmt(a)}</span></li>`).join('')}</ol>`;
-}
-D.forEach((x,j)=>{const b=document.createElement('button');b.role='tab';if(x.star)b.className='star';
-  b.innerHTML=`<span>${x.w}</span><b>${x.d}</b><span>May</span>`;b.onclick=()=>show(j);
-  b.onkeydown=e=>{if(e.key==='ArrowRight'){e.preventDefault();show(cur+1,1)}if(e.key==='ArrowLeft'){e.preventDefault();show(cur-1,1)}};
-  days.appendChild(b)});
-show(0);
-
-
-
-
-// gallery: hide any photo that fails to load
-document.querySelectorAll('#gal img').forEach(im=>{const f=()=>im.closest('figure').remove();if(im.complete&&!im.naturalWidth)f();else im.addEventListener('error',f)});
-
-// countdown
 const T=new Date('2027-05-19T14:45:00+08:00').getTime(),p=n=>String(n).padStart(2,'0');
 function tick(){let t=Math.max(0,T-Date.now());const d=Math.floor(t/864e5);t-=d*864e5;const h=Math.floor(t/36e5);t-=h*36e5;
  document.getElementById('cd-d').textContent=d;document.getElementById('cd-h').textContent=p(h);document.getElementById('cd-m').textContent=p(Math.floor(t/6e4));}
 tick();setInterval(tick,30000);
-
-// nav + reveal
 const nav=document.getElementById('nav');const onS=()=>nav.classList.toggle('solid',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
